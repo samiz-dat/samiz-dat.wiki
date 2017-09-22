@@ -4,8 +4,8 @@ This page is a work in progress
 
 ## Words
 
-[Alex Bryne, Indigenous Knowledge and Libraries: An Afterword](http://www.tandfonline.com/doi/abs/10.1080/00048623.2005.10721260)
-[Peter Van Garderen, Decentralized Autonomous Collections](https://medium.com/on-archivy/decentralized-autonomous-collections-ff256267cbd6)
+- [Alex Bryne, Indigenous Knowledge and Libraries: An Afterword](http://www.tandfonline.com/doi/abs/10.1080/00048623.2005.10721260)
+- [Peter Van Garderen, Decentralized Autonomous Collections](https://medium.com/on-archivy/decentralized-autonomous-collections-ff256267cbd6)
 
 ## Technology
 
