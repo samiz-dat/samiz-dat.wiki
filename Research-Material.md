@@ -5,6 +5,7 @@ This page is a work in progress
 ## Words
 
 - [Alex Bryne, Indigenous Knowledge and Libraries: An Afterword](http://www.tandfonline.com/doi/abs/10.1080/00048623.2005.10721260)
+- [Jarrett M. Drake: RadTech Meets RadArch: Towards A New Principle for Archives and Archival Description](https://medium.com/on-archivy/radtech-meets-radarch-towards-a-new-principle-for-archives-and-archival-description-568f133e4325)
 - [Peter Van Garderen, Decentralized Autonomous Collections](https://medium.com/on-archivy/decentralized-autonomous-collections-ff256267cbd6)
 
 ## Technology
